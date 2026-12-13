@@ -1,0 +1,22 @@
+{
+  "_note": "Indicative reference prices for the prototype only. Gulf Keys must replace them with its own current figures before real use. basis: 'published' = taken from a published average, 'derived' = area average rent x 0.72 (the 1-bed / all-sizes ratio seen in Al Majaz), 'estimate' = team estimate, to confirm.",
+  "_sources": {
+    "khaleej_times_oct_2026": "https://www.khaleejtimes.com/business/sharjah-rents-rise-across-key-communities-al-mamzar-al-nabba-lead",
+    "property_finder_al_majaz_1bed": "https://www.propertyfinder.ae/en/plp/rent/apartment-for-rent-sharjah-al-majaz-al-majaz-1-125663560.html",
+    "bayut_sharjah_report_2025": "https://www.bayut.com/mybayut/sharjah-market-report-2025/"
+  },
+  "bedroom_multipliers": {
+    "rent": {"studio": 0.75, "1": 1.0, "2": 1.4, "3": 1.9, "4+": 2.5},
+    "buy":  {"studio": 0.72, "1": 1.0, "2": 1.5, "3": 2.2, "4+": 3.0}
+  },
+  "areas": {
+    "Al Khan":    {"rent_1bed": 42400, "rent_basis": "derived",   "buy_1bed": 699000, "buy_basis": "published"},
+    "Al Majaz":   {"rent_1bed": 38600, "rent_basis": "published", "buy_1bed": 550000, "buy_basis": "estimate"},
+    "Al Taawun":  {"rent_1bed": 35700, "rent_basis": "derived",   "buy_1bed": 600000, "buy_basis": "estimate"},
+    "Al Nahda":   {"rent_1bed": 33800, "rent_basis": "derived",   "buy_1bed": 600000, "buy_basis": "estimate"},
+    "Al Mahatah": {"rent_1bed": 25900, "rent_basis": "derived",   "buy_1bed": 450000, "buy_basis": "estimate"},
+    "Al Qasimia": {"rent_1bed": 27000, "rent_basis": "estimate",  "buy_1bed": 400000, "buy_basis": "estimate"},
+    "Muwaileh":   {"rent_1bed": 42000, "rent_basis": "estimate",  "buy_1bed": 550000, "buy_basis": "estimate"},
+    "Aljada":     {"rent_1bed": 45000, "rent_basis": "estimate",  "buy_1bed": 747000, "buy_basis": "published"}
+  }
+}
